@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="./Style/index.css" rel="stylesheet">
+
+</head>
+
+<body>
+ <div class="container">
+
+<!--Page title and search section--> 
+<header class="title-container">
+    <h2>Weather App</h2>
+</header>
+
+<!-- Search section -->
+<div class="search-wrapper">
+    <input class="search-box-input" type="text" placeholder="City name" id="search-input">
+    <button class="search-button" type="button" onclick="handleSearch()">Search</button>
+</div>
+
+<!-- Error message -->
+ <div id="error-msg" class="error-msg"></div>
+
+  <!-- Loading -->
+  <div id="loading" class="loading hidden">Loading...</div>
+
+<!-- Hero Section -->
+<section id="hero" class="hero hidden">
+    <span id="hero-icon" class="weather-icon"></span>
+    <h3 id="city-name"></h3>
+    <h1 id="temperature"></h1>
+    <p id="description"></p>
+</section>
+
+
+<!--Statistics Card-->
+   <section id="stats" class="stats hidden">
+    <div class="stat-card">
+        <span class="stat-label">Humidity</span>
+        <span id="humidity" class="stat-value"></span>
+    </div>
+    <div class="stat-card">
+        <span class="stat-label">Wind Speed</span>
+        <span id="wind-speed" class="stat-value"></span>
+    </div>
+    <div class="stat-card">
+        <span class="stat-label">UV Index</span>
+        <span id="uv-index" class="stat-value"></span>
+    </div>
+    </section>
+
+<!-- Forecast Section -->
+<section id="forecast-section" class="forecast-section hidden">
+    <h3 class="forecast-title">5-Day Forecast</h3>
+    <div id="forecast-grid" class="forecast-grid"></div>
+</section>
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>
